@@ -25,10 +25,6 @@ Click the cookie to earn cookies and purchase upgrades to increase production.
 - C++
 - Unreal UMG UI
 
-## Screenshots
-
-![Cookie Clicker](screenshot.png)
-
 ## Author
 
 Teo Staniszewski
